@@ -2,7 +2,7 @@
   "name": "refgrow",
   "displayName": "Refgrow",
   "version": "1.0.0",
-  "description": "The distribution infrastructure for software. Find places that already reach your buyers, add a partner program to your app and see which partners bring paying customers.",
+  "description": "The distribution infrastructure for software. Refgrow connects software companies with the people, platforms and AI agents that bring them paying customers.",
   "author": {
     "name": "Refgrow",
     "url": "https://refgrow.com"
@@ -18,5 +18,8 @@
     "saas",
     "growth"
   ],
-  "privacyPolicyUrl": "https://refgrow.com/privacy"
+  "privacyPolicyUrl": "https://refgrow.com/privacy",
+  "documentationUrl": "https://refgrow.com/docs/mcp-server",
+  "termsOfServiceUrl": "https://refgrow.com/terms",
+  "supportUrl": "https://refgrow.com/docs"
 }
