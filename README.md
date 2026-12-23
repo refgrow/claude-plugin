@@ -30,7 +30,7 @@ Then run `/mcp`, choose refgrow and sign in. You need a Refgrow account, and the
 
 ## Data and permissions
 
-The connector sends the requests you ask for to refgrow.com, for the one program you picked. Searches send the public phrase or domain you search for to Refgrow's search provider. The plugin has no hooks and no background scripts. Emails, invitations and program changes need your approval first. To disconnect, delete the connected app's key in Refgrow under Settings, API Keys.
+The connector sends the requests you ask for to refgrow.com, for the one program you picked. Searches send the public phrase or domain you search for to Refgrow's search provider. The dry-run test sale uses the Stripe CLI on your computer in Stripe test mode. Refgrow keeps your program data, including partner and customer emails you add, until you delete it or your account. The plugin has no hooks and no background scripts. Emails, invitations and program changes need your approval first. To disconnect, delete the connected app's key in Refgrow under Settings, API Keys.
 
 [Privacy policy](https://refgrow.com/privacy) · [Documentation](https://refgrow.com/docs/mcp-server) · support@refgrow.com
 
