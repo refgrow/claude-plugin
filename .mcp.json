@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "refgrow": {
+      "type": "http",
+      "url": "https://refgrow.com/mcp"
+    }
+  }
+}

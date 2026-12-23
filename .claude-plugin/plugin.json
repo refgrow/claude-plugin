@@ -1,0 +1,22 @@
+{
+  "name": "refgrow",
+  "displayName": "Refgrow",
+  "version": "1.0.0",
+  "description": "The distribution infrastructure for software. Find places that already reach your buyers, add a partner program to your app and see which partners bring paying customers.",
+  "author": {
+    "name": "Refgrow",
+    "url": "https://refgrow.com"
+  },
+  "homepage": "https://refgrow.com",
+  "repository": "https://github.com/refgrow/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "distribution",
+    "partners",
+    "affiliate",
+    "referral",
+    "saas",
+    "growth"
+  ],
+  "privacyPolicyUrl": "https://refgrow.com/privacy"
+}

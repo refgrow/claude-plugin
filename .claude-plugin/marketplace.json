@@ -1,0 +1,14 @@
+{
+  "name": "refgrow",
+  "owner": {
+    "name": "Refgrow",
+    "url": "https://refgrow.com"
+  },
+  "plugins": [
+    {
+      "name": "refgrow",
+      "source": "./",
+      "description": "Find places that already reach your buyers, add a partner program to your app and see which partners bring paying customers."
+    }
+  ]
+}
