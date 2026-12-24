@@ -43,7 +43,7 @@ Open each candidate's page and drop those that sell placements only, are inactiv
 - why its audience buys this kind of product, with the fact from the page that shows it
 - the contact route it publishes
 - what to propose: a guide, a listing correction, a template, a review account
-- a draft of up to 100 words
+- a draft of up to 100 words. A draft to someone who does not know the user ends with a line that says how to opt out, for example "Not interested? Reply no and I won't write again."
 
 If fewer than five fit, show fewer and say so.
 
@@ -52,6 +52,12 @@ If fewer than five fit, show fewer and say so.
 After the user picks, save each one with `add_opportunity` or `update_opportunity`, and create a tracked link with `create_placement_link` when a partner is assigned. For partner emails use `preview_partner_email`, show the exact recipient and text, and call `send_approved_partner_email` only after a clear yes to that email.
 
 Later, `verify_placement` checks that the link is live and `get_placement_results` shows visits and purchases.
+
+## 6. Honour opt-outs
+
+- When someone declines or asks not to be contacted, set that opportunity to `dismissed` with `update_opportunity` and never draft another message to them.
+- Before drafting, check `list_opportunities` with the state `dismissed` and skip those people.
+- Emails sent by Refgrow carry an unsubscribe link and skip people who unsubscribed. Do not work around a skip by writing to the same person another way.
 
 ## What not to claim
 

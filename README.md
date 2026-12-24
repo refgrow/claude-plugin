@@ -28,6 +28,12 @@ Then run `/mcp`, choose refgrow and sign in. You need a Refgrow account, and the
 - "Add Refgrow to this project and test it."
 - "Which partners have not brought a first visit yet?"
 
+## Email and opt-outs
+
+Emails to partners and invitations to your customers or to Partner Network members have an unsubscribe link, and people who unsubscribed are skipped. An email you send through this plugin needs your approval first. If the AI partner manager is on in your program, Refgrow also sends your partners its own onboarding emails, with the same unsubscribe link. Network invitations go only to partners who opted in to be invited.
+
+The plugin does not email people found in a search. You contact them yourself. Drafts for people you don't know end with a line that says how to opt out, and anyone who declines or opts out is marked as dismissed and is not contacted again.
+
 ## Data and permissions
 
 The connector sends the requests you ask for to refgrow.com, for the one program you picked. Searches send the public phrase or domain you search for to Refgrow's search provider. The dry-run test sale uses the Stripe CLI on your computer in Stripe test mode. Refgrow keeps your program data, including partner and customer emails you add, until you delete it or your account. The plugin has no hooks and no background scripts. Emails, invitations and program changes need your approval first. To disconnect, delete the connected app's key in Refgrow under Settings, API Keys.
